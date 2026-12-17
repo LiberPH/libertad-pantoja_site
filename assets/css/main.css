@@ -1894,3 +1894,5 @@ summary:focus-visible,
 .taller-programa p { margin: 0; }
 .taller-sesion { font-family: 'Fraunces', serif; font-size: 1.05rem; color: var(--tinta-cafe); }
 .taller-lecturas { margin-top: 4px !important; color: var(--tinta-media); font-size: 0.9rem; line-height: 1.55; }
+.club-flyer { max-width: 420px; }
+.club-flyer img { display: block; width: 100%; height: auto; }
