@@ -8,3 +8,10 @@ PENDIENTES.md
 .impeccable/
 PRODUCT.md
 DESIGN.md
+
+# Jekyll en local: gemas en vendor/ (bundle config path vendor/bundle)
+vendor/
+.bundle/
+.jekyll-cache/
+_site/
+Gemfile.lock
