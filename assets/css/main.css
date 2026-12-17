@@ -1883,6 +1883,7 @@ summary:focus-visible,
 }
 .taller-datos .metadata-list div { grid-template-columns: 110px 1fr; }
 .taller-estado { color: var(--verde); border-color: rgba(44, 93, 79, 0.4); background: rgba(44, 93, 79, 0.06); }
+.taller-estado.taller-concluido { color: var(--tinta-media); border-color: rgba(42, 38, 34, 0.25); background: transparent; }
 .taller-datos .art-terms { margin-top: 12px; }
 .taller-programa { margin: 0; padding-left: 0; list-style: none; counter-reset: sesion; }
 .taller-programa li { display: grid; grid-template-columns: 70px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(42, 38, 34, 0.12); }
